@@ -1,3 +1,5 @@
+__TOC__
+
 # prop($property, $values...)
 `prop()` generates a set of media queries for a given CSS property and series of values. Any property can be specified, but I'd typically use this on fluid type, to adjust the size or line-height at different screen sizes.
 
