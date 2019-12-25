@@ -1,4 +1,4 @@
-## prop()
+# prop()
 `prop()` generates a set of media queries for a given property and series of breakpoints.
 
 ### Expectations
