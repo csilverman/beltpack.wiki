@@ -1,5 +1,8 @@
-# prop()
-`prop()` generates a set of media queries for a given property and series of breakpoints.
+# prop($property, $values...)
+`prop()` generates a set of media queries for a given CSS property and series of values. Any property can be specified, but I'd typically use this on fluid type, to adjust the size or line-height at different screen sizes.
+
+* `$property`: a CSS property: `font-size`, `line-height', etc.
+* `$values...`: an unlimited series of values. The order should correspond to the order in which breakpoints are specified in a map. See below. 
 
 ### Expectations
 
@@ -15,7 +18,9 @@ $breakpoints: (
 
 ### Usage
 
-`@include prop("font-size", 1.1em, 1.8em, 7em);`
+p {
+  `@include prop("font-size", 1.1em, 1.8em, 7em);`
+}
 
 ### Output
 
