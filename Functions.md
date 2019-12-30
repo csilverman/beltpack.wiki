@@ -41,3 +41,15 @@ p {
   }
 }
 ```
+
+
+# font-face()
+`font-face($name, $directory: null, $weight: null, $style: null, $exts: otf woff2 woff)`
+`font-face()` generates a `@font-face` definition for a given font. 
+
+**Note** This is a little complicated, and I'm not fully documenting it at this time. I might rewrite it to take a map instead of a list of parameters, so you can specify what you want and not worry about the order, or putting in `null` for the parameters you didn't specify.
+
+
+
+
+
