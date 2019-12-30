@@ -45,11 +45,19 @@ p {
 
 # font-face()
 `font-face($name, $directory: null, $weight: null, $style: null, $exts: otf woff2 woff)`
-`font-face()` generates a `@font-face` definition for a given font. 
+
+`font-face()` generates a `@font-face` definition for a given font. Call it for each font file you want to include.
 
 **Note** This is a little complicated, and I'm not fully documenting it at this time. I might rewrite it to take a map instead of a list of parameters, so you can specify what you want and not worry about the order, or putting in `null` for the parameters you didn't specify.
 
+### Expectations
 
+* `font-face()` expects that all fonts will be in the assets folder: `/assets/fonts/font.ttf`. In some cases, like if you're using a family, fonts might be in their own directory: `/assets/fonts/font-family/font.ttf`.
+
+### Parameters
+
+* `name` - The name of the specific font file.
+* `directory` - 
 
 
 
