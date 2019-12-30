@@ -57,7 +57,7 @@ p {
 ### Parameters
 
 * `name` - The name of the specific font file.
-* `directory` - 
+* `directory` - Optional. 
 
 
 
